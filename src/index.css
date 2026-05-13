@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-cream: #FAF3E0;
+  --color-ivory: #FFF8F0;
+  --color-mocha: #3B2314;
+  --color-mocha-light: #6B3F28;
+  --color-blush: #E8A598;
+  --color-gold: #C9993F;
+  --color-gold-light: #E8B86D;
+  --color-text-dark: #2C1A0E;
+  --color-text-mid: #6B4C3B;
+  --color-text-light: #FAF3E0;
+
+  --shadow-warm: 0 8px 32px rgba(59, 35, 20, 0.15);
+  --radius-card: 16px;
+  --radius-btn: 50px;
+}
+
+@layer base {
+  body {
+    @apply bg-ivory text-text-dark font-sans;
+    scroll-behavior: smooth;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.animate-twinkle {
+  animation: twinkle 3s ease-in-out infinite;
+}
